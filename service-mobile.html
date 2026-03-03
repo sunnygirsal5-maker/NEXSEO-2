@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Apps - NEXSEO</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <style>
+        .page-hero {
+            padding-top: 150px;
+            padding-bottom: 50px;
+            text-align: center;
+        }
+
+        .service-content-wrapper {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .service-content-wrapper p {
+            margin-bottom: 1.5rem;
+            font-size: 1.15rem;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation Menu -->
+    <nav class="navbar" id="navbar" style="background: var(--bg-glass); box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05);">
+        <div class="container nav-container">
+            <a href="index.html" class="logo text-gradient" style="font-size: 1.8rem; letter-spacing: 1px;">
+                NEXSEO
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li class="dropdown">
+                    <a href="index.html#services">Services <i class="fa-solid fa-chevron-down"
+                            style="font-size: 0.8rem; margin-left: 0.3rem;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="service-web.html">Web Development</a></li>
+                        <li><a href="service-mobile.html">Mobile Apps</a></li>
+                        <li><a href="service-seo.html">SEO</a></li>
+                        <li><a href="service-content.html">Content Writing</a></li>
+                    </ul>
+                </li>
+                <li><a href="works.html">Our Works</a></li>
+                <li><a href="index.html#learning">Learning Guides</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Title -->
+    <section class="page-hero bg-main">
+        <div class="container fade-up">
+            <h1>Mobile <span class="text-gradient">Apps</span></h1>
+            <p>Native iOS and Android application development using modern cross-platform frameworks.</p>
+        </div>
+    </section>
+
+    <!-- Service Details -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="service-content-wrapper fade-up">
+                <i class="fa-solid fa-mobile-screen text-gradient" style="font-size: 3rem; margin-bottom: 2rem;"></i>
+                <h2>Dominating the App Stores</h2>
+                <p>We provide full-lifecycle native and cross-platform native application development for iOS and
+                    Android. At NEXSEO, we utilize modern frameworks (such as React Native and Flutter) to dramatically
+                    reduce development time while maintaining 60FPS fluid native animations and hardware-level
+                    performance.</p>
+                <p>We heavily prioritize smooth, intuitive user interfaces (UI) and heavily-researched User Experience
+                    (UX) design. A mobile app must be completely friction-less; otherwise, users will uninstall it
+                    immediately. Our designs are crafted to maximize your app's retention rate and monetization
+                    potential.</p>
+                <p>From initial market research and UI prototyping to rigorous API integration, robust QA testing, and
+                    finally publishing smoothly to the Apple App Store and Google Play Store, we handle the entire
+                    process end-to-end.</p>
+
+                <a href="contact.html" class="btn btn-primary mt-4">Get a Quote for this Service</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="fade-up">
+                    <h3 class="logo mb-4" style="font-size: 1.8rem;">NEXSEO</h3>
+                    <p>The top software house in Pakistan. Ready to escalate your digital growth.</p>
+                    <div class="footer-socials">
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <!-- Col 2 -->
+                <div class="fade-up" style="transition-delay: 0.1s;">
+                    <h4 class="mb-4">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="terms.html">Terms and Conditions</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <!-- Col 3 -->
+                <div class="fade-up" style="transition-delay: 0.2s;">
+                    <h4 class="mb-4">Contact Details</h4>
+                    <ul class="footer-links">
+                        <li><i class="fa-solid fa-phone mr-2 text-gradient"></i> 03287838323</li>
+                        <li><i class="fa-solid fa-phone mr-2 text-gradient"></i> 03442296663</li>
+                        <li><i class="fa-solid fa-envelope mr-2 text-gradient"></i> hello@nexseo.agency</li>
+                        <li><i class="fa-solid fa-location-dot mr-2 text-gradient"></i> Pakistan, Punjab District
+                            Bhakkar</li>
+                    </ul>
+                </div>
+                <!-- Col 4 -->
+                <div class="fade-up" style="transition-delay: 0.3s;">
+                    <h4 class="mb-4">Newsletter</h4>
+                    <p>Subscribe to our newsletter for the latest updates and offers.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit" class="btn btn-primary" style="padding: 0.8rem;"><i
+                                class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2026 NEXSEO | <a href="terms.html" style="color: inherit;">Terms</a> | <a href="privacy.html"
+                    style="color: inherit;">Privacy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

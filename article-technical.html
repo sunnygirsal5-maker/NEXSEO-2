@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INP Optimization: Core Web Vitals - NEXSEO</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <style>
+        .article-hero {
+            padding-top: 150px;
+            text-align: center;
+        }
+
+        .article-featured-img {
+            width: 100%;
+            max-height: 500px;
+            object-fit: cover;
+            border-radius: var(--radius-lg);
+            margin: 2rem 0 4rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .article-body {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: var(--text-muted);
+        }
+
+        .article-body h2 {
+            margin-top: 3rem;
+            color: var(--text-main);
+            font-size: 2rem;
+        }
+
+        .article-body p {
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="noise-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo text-gradient"
+                style="font-size: 1.8rem; letter-spacing: 1px; text-decoration: none;">
+                NEXSEO
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li class="dropdown">
+                    <a href="index.html#services">Services <i class="fa-solid fa-chevron-down"
+                            style="font-size: 0.8rem; margin-left: 0.3rem;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="service-web.html">Web Development</a></li>
+                        <li><a href="service-mobile.html">Mobile Apps</a></li>
+                        <li><a href="service-seo.html">SEO</a></li>
+                        <li><a href="service-content.html">Content Writing</a></li>
+                    </ul>
+                </li>
+                <li><a href="index.html#works">Our Works</a></li>
+                <li><a href="index.html#learning">Learning Guides</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="index.html#contact" class="btn btn-primary hover-target">Get a Proposal</a>
+        </div>
+    </nav>
+
+    <!-- Article Content -->
+    <article class="container section-padding article-hero">
+        <div class="badge fade-up">Technical Intel</div>
+        <h1 class="fade-up">INP Optimization: Why Your Site is Failing the New Core Web Vitals</h1>
+        <div class="article-meta fade-up" style="justify-content: center; gap: 2rem; margin-top: 1rem;">
+            <span><i class="fa-regular fa-calendar"></i> Feb 18, 2026</span>
+            <span><i class="fa-solid fa-user-tie"></i> By Sunny</span>
+        </div>
+
+        <img src="assets/article-featured.png" alt="High Tech Code Optimization"
+            class="article-featured-img fade-up glass-image"
+            onerror="this.outerHTML='<div class=\'img-placeholder\' style=\'height:400px; margin: 2rem 0 4rem;\'><i class=\'fa-solid fa-gauge-high\'></i><p>Image processing...</p></div>'">
+
+        <div class="article-body fade-up text-left" style="text-align: left;">
+            <p>Interaction to Next Paint (INP) has officially replaced First Input Delay (FID) as the defining Core Web
+                Vitals metric for responsiveness. If you haven't audited your JavaScript execution recently, your
+                rankings are likely at risk.</p>
+
+            <h2>What is INP?</h2>
+            <p>While FID only measured the delay of the <i>first</i> interaction on a page, INP measures the latency of
+                <i>all</i> interactions (clicks, taps, keyboard inputs) throughout the entire lifespan of a user's
+                visit. It logs the worst (longest) delay and reports it to Google.
+            </p>
+
+            <h2>Why Sites Fail INP</h2>
+            <ul class="feature-list" style="margin-left: 0; padding-left: 0;">
+                <li><i class="fa-solid fa-check text-gradient"></i> <strong>Long Main Thread Tasks:</strong> Heavy
+                    JavaScript that blocks the browser from painting the next frame.</li>
+                <li><i class="fa-solid fa-check text-gradient"></i> <strong>Bloated Third-Party Scripts:</strong>
+                    Tracking pixels, chat widgets, and ad scripts running synchronously.</li>
+                <li><i class="fa-solid fa-check text-gradient"></i> <strong>Complex DOM Structures:</strong>
+                    Re-rendering massive trees of HTML upon a simple click event.</li>
+            </ul>
+
+            <h2>The Fix: Yielding to the Main Thread</h2>
+            <p>The most effective strategy to improve INP is breaking up long tasks. Instead of running a 150ms script
+                in one go, modern development uses techniques like <code>setTimeout()</code>,
+                <code>requestAnimationFrame</code>, or the new <code>scheduler.yield()</code> API to pause heavy work,
+                let the browser respond to the user, and then resume the script.
+            </p>
+
+            <a href="index.html#insights" class="btn btn-outline hover-target mt-4"><i
+                    class="fa-solid fa-arrow-left"></i> Back to Insights</a>
+        </div>
+    </article>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-container">
+            <div class="footer-cta glass-panel fade-up">
+                <h2>Ready to <span class="text-gradient">Scale</span>?</h2>
+                <p>Stop losing revenue to your competitors. Let's build a bespoke strategy that floods your pipeline.
+                </p>
+                <form class="cta-form">
+                    <input type="url" placeholder="Enter your website URL" required class="hover-target">
+                    <button type="submit" class="btn btn-primary hover-target">Get Free Audit <i
+                            class="fa-solid fa-arrow-right"></i></button>
+                </form>
+            </div>
+
+            <div class="footer-content">
+                <div class="footer-col brand-col fade-up">
+                    <h3 class="logo text-gradient mb-2" style="font-size: 1.8rem;">NEXSEO</h3>
+                    <p class="mb-3" style="max-width: 250px;">The modern standard for top-tier search excellence.</p>
+                </div>
+
+                <div class="footer-col company-col fade-up" style="transition-delay: 0.1s;">
+                    <h4 class="mb-2">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#about" class="hover-target">About Us</a></li>
+                        <li><a href="#" class="hover-target">Terms and Conditions</a></li>
+                        <li><a href="#" class="hover-target">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col links-col fade-up" style="transition-delay: 0.2s;">
+                    <h4 class="mb-2">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://twitter.com" target="_blank" class="hover-target"><i
+                                    class="fa-brands fa-x-twitter"></i> Twitter</a></li>
+                        <li><a href="https://facebook.com" target="_blank" class="hover-target"><i
+                                    class="fa-brands fa-facebook-f"></i> Facebook</a></li>
+                        <li><a href="https://instagram.com" target="_blank" class="hover-target"><i
+                                    class="fa-brands fa-instagram"></i> Instagram</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col contact-col fade-up" style="transition-delay: 0.3s;">
+                    <h4 class="mb-2">Contact Us</h4>
+                    <ul class="contact-info">
+                        <li><i class="fa-solid fa-phone text-gradient"></i> <a href="tel:+18005550199"
+                                class="hover-target">+1 (800) 555-0199</a></li>
+                        <li><i class="fa-brands fa-whatsapp text-gradient"></i> <a href="https://wa.me/15550123456"
+                                target="_blank" class="hover-target">+1 (555) 012-3456</a></li>
+                        <li><i class="fa-regular fa-envelope text-gradient"></i> <a href="mailto:hello@nexseo.agency"
+                                class="hover-target">hello@nexseo.agency</a></li>
+                        <li><i class="fa-solid fa-location-dot text-gradient"></i>
+                            <address>123 Innovation Drive, Silicon Valley, CA</address>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom mt-4 fade-up">
+                <div class="copyright">
+                    &copy; 2026 NEXSEO Agency. All rights reserved. Designed for the Future.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

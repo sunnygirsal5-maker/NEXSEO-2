@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXSEO - Best Software House in Pakistan</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+</head>
+
+<body>
+    <!-- 1. Navigation Menu -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo text-gradient" style="font-size: 1.8rem; letter-spacing: 1px;">
+                NEXSEO
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li class="dropdown">
+                    <a href="index.html#services">Services <i class="fa-solid fa-chevron-down"
+                            style="font-size: 0.8rem; margin-left: 0.3rem;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="service-web.html">Web Development</a></li>
+                        <li><a href="service-mobile.html">Mobile Apps</a></li>
+                        <li><a href="service-seo.html">SEO</a></li>
+                        <li><a href="service-content.html">Content Writing</a></li>
+                    </ul>
+                </li>
+                <li><a href="works.html">Our Works</a></li>
+                <li><a href="index.html#learning">Learning Guides</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 2. Hero / Banner Section -->
+    <header class="hero" id="home">
+        <div class="container">
+            <div class="hero-content fade-up">
+                <h1><span class="text-gradient">Website Development</span></h1>
+                <p>We build professional, high-performance websites designed to accelerate your business growth. Stand
+                    out online with clean code and stunning interfaces.</p>
+                <div class="mt-4" style="display: flex; gap: 1rem; align-items: center;" id="hero-actions-container">
+                    <a href="#services" class="btn btn-primary">View More <i class="fa-solid fa-arrow-right"></i></a>
+                    <button class="btn btn-outline hover-target" id="show-audit-btn"
+                        style="background: var(--bg-glass); box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-color: transparent;">Free
+                        Site Audit <i class="fa-solid fa-ranking-star"></i></button>
+                    <form id="audit-form"
+                        style="display: none; align-items: center; gap: 0.5rem; animation: slideIn 0.3s ease forwards;"
+                        onsubmit="event.preventDefault(); alert('Audit request submitted for processing!');">
+                        <input type="url" placeholder="https://yourwebsite.com" required
+                            style="padding: 0.8rem 1.5rem; border-radius: 50px; border: 1px solid var(--border-color); outline: none; font-family: var(--font-body); width: 250px; background: var(--bg-glass); box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);"
+                            class="hover-target">
+                        <button type="submit" class="btn btn-primary hover-target" style="padding: 0.8rem 1.5rem;">Audit
+                            Now</button>
+                    </form>
+                </div>
+                <style>
+                    @keyframes slideIn {
+                        from {
+                            opacity: 0;
+                            transform: translateX(-20px);
+                        }
+
+                        to {
+                            opacity: 1;
+                            transform: translateX(0);
+                        }
+                    }
+                </style>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. Services / Features Section -->
+    <section class="section-padding" id="services">
+        <div class="container">
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="glass-panel text-center fade-up" style="padding: 2rem;">
+                    <div class="service-icon mx-auto"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Website Development</h3>
+                    <p>Professional, fully responsive websites tailored for all business niches.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="glass-panel text-center fade-up" style="transition-delay: 0.1s; padding: 2rem;">
+                    <div class="service-icon mx-auto"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h3>App Development</h3>
+                    <p>Feature-rich mobile applications developed natively for iOS and Android.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="glass-panel text-center fade-up" style="transition-delay: 0.2s; padding: 2rem;">
+                    <div class="service-icon mx-auto"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                    <h3>Search Engine Optimization</h3>
+                    <p>Improve your website's ranking, visibility, and dominate organic search.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. About / Company Introduction -->
+    <section class="section-padding bg-main" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="fade-up">
+                    <h2 class="mb-4">Best Software House in Pakistan to Grow Your Business Online</h2>
+                    <p class="mb-3">NEXSEO is recognized as the top software company in Pakistan. Our primary focus is
+                        on delivering unmatched quality, reliability, and customized software solutions tailored to your
+                        unique requirements.</p>
+                    <p class="mb-4">Our team of experts utilizes cutting-edge technologies and robust strategies to
+                        ensure high client satisfaction and strict on-time delivery across all projects.</p>
+                    <a href="contact.html" class="btn btn-primary mt-4">Get Free Quote Now</a>
+                </div>
+                <div class="about-img glass-panel fade-up"
+                    style="transition-delay: 0.2s; padding: 2rem; background: var(--blue-light);">
+                    <img src="assets/expert-team.png" alt="NEXSEO Software House Pakistan"
+                        style="border-radius: var(--radius-md);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Solutions / Services Highlights Section -->
+    <section class="section-padding" id="solutions">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2>We Deliver Solutions With The Goal Of <span class="text-gradient">Trusting Relationships</span></h2>
+            </div>
+            <div class="solutions-grid text-center mt-4">
+                <a href="service-web.html" class="glass-panel text-center fade-up hover-target"
+                    style="padding: 2rem; display: block;">
+                    <i class="fa-solid fa-code text-gradient mb-2" style="font-size: 2rem;"></i>
+                    <h4>Web Development</h4>
+                    <p style="font-size: 0.95rem; color: var(--text-muted); margin-top: 1rem;">Custom, high-converting
+                        websites optimized for speed and SEO.</p>
+                </a>
+                <a href="service-mobile.html" class="glass-panel text-center fade-up hover-target"
+                    style="transition-delay: 0.1s; padding: 2rem; display: block;">
+                    <i class="fa-solid fa-mobile-screen text-gradient mb-2" style="font-size: 2rem;"></i>
+                    <h4>Mobile Apps</h4>
+                    <p style="font-size: 0.95rem; color: var(--text-muted); margin-top: 1rem;">Native iOS and Android
+                        application development using modern cross-platform frameworks.</p>
+                </a>
+                <a href="service-seo.html" class="glass-panel text-center fade-up hover-target"
+                    style="transition-delay: 0.2s; padding: 2rem; display: block;">
+                    <i class="fa-solid fa-chart-line text-gradient mb-2" style="font-size: 2rem;"></i>
+                    <h4>SEO</h4>
+                    <p style="font-size: 0.95rem; color: var(--text-muted); margin-top: 1rem;">Data-driven Search Engine
+                        Optimization focused on long-term organic growth.</p>
+                </a>
+                <a href="service-content.html" class="glass-panel text-center fade-up hover-target"
+                    style="transition-delay: 0.3s; padding: 2rem; display: block;">
+                    <i class="fa-solid fa-pen-nib text-gradient mb-2" style="font-size: 2rem;"></i>
+                    <h4>Content Writing</h4>
+                    <p style="font-size: 0.95rem; color: var(--text-muted); margin-top: 1rem;">Engaging, persuasive, and
+                        keyword-rich copywriting tailored to your target audience.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Why Choose Us / Key Features Section -->
+    <section class="section-padding" style="background: var(--bg-secondary);">
+        <div class="container about-grid">
+            <div class="fade-up">
+                <img src="assets/man-pointing.png" alt="Why Choose Us" class="about-img">
+            </div>
+            <div class="fade-up">
+                <h2>Why to Choose NEXSEO</h2>
+                <ul class="why-choose-list mt-4">
+                    <li><i class="fa-solid fa-tags"></i> Affordable Web Services</li>
+                    <li><i class="fa-solid fa-headset"></i> 24/7 Client Support</li>
+                    <li><i class="fa-solid fa-clock"></i> On-time Delivery</li>
+                    <li><i class="fa-solid fa-user-tie"></i> Skilled Experts</li>
+                    <li><i class="fa-solid fa-screwdriver-wrench"></i> Advanced Tools</li>
+                    <li><i class="fa-solid fa-arrow-trend-up"></i> Continuous Improvement</li>
+                    <li><i class="fa-solid fa-share-nodes"></i> Social Marketing</li>
+                    <li><i class="fa-regular fa-comments"></i> Clear Communication</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Expertise / Skills Section -->
+    <section class="section-padding">
+        <div class="container about-grid">
+            <div class="fade-up">
+                <h2 class="mb-4">Main Area of <span class="text-gradient">Expertise</span></h2>
+
+                <div class="skill-bar-container">
+                    <div class="skill-info"><span>Website Development</span><span>95%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95%"></div>
+                    </div>
+                </div>
+                <div class="skill-bar-container">
+                    <div class="skill-info"><span>Android App Development</span><span>92%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="92%"></div>
+                    </div>
+                </div>
+                <div class="skill-bar-container">
+                    <div class="skill-info"><span>SEO</span><span>82%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="82%"></div>
+                    </div>
+                </div>
+                <div class="skill-bar-container">
+                    <div class="skill-info"><span>Content Writing</span><span>97%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="97%"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="fade-up text-center">
+                <img src="assets/expert-team.png" alt="Our Experts" class="about-img"
+                    style="max-width: 80%; margin: 0 auto;">
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Statistics / Counters Section -->
+    <section class="stats-section">
+        <div class="container stats-grid">
+            <div class="fade-up">
+                <div class="stat-number" data-target="1300">0</div>
+                <div class="stat-label">Successful Projects</div>
+            </div>
+            <div class="fade-up" style="transition-delay: 0.1s;">
+                <div class="stat-number" data-target="400">0</div>
+                <div class="stat-label">Happy Clients</div>
+            </div>
+            <div class="fade-up" style="transition-delay: 0.2s;">
+                <div class="stat-number" data-target="20">0</div>
+                <div class="stat-label">Expert Team Members</div>
+            </div>
+            <div class="fade-up" style="transition-delay: 0.3s;">
+                <div class="stat-number" data-target="45000">0</div>
+                <div class="stat-label">FACEBOOK FOLLOWERS</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Importance / Info Section -->
+    <section class="section-padding info-section">
+        <div class="container text-center fade-up" style="max-width: 800px;">
+            <h2>Why Is It Important To Have A High-Quality Business Website?</h2>
+            <div class="expandable-content">
+                <p class="mt-4 mb-4">A professional website is the foundation of your digital presence. It builds
+                    immediate credibility with potential customers, acts as a 24/7 sales representative, and drives
+                    measurable business growth by converting massive amounts of online traffic into paying clients.</p>
+                <div class="expanded-text" style="display: none;">
+                    <p class="mb-4">Furthermore, a well-optimized business website ensures that your services are
+                        discoverable on search engines, dramatically lowering customer acquisition costs over time. In
+                        2026, consumers expect seamless digital interactions; without a robust website, you risk losing
+                        substantial market share to competitors who prioritize their online presence.</p>
+                </div>
+            </div>
+            <button class="btn btn-primary read-more-btn mt-2">Read More <i
+                    class="fa-solid fa-chevron-down"></i></button>
+        </div>
+    </section>
+
+    <!-- 10. Recent Trends Section -->
+    <section class="section-padding info-section" style="background: var(--bg-secondary);">
+        <div class="container info-grid">
+            <div class="fade-up">
+                <h2>What Are The Recent Trends of <span class="text-gradient">Mobile Apps</span> in Business?</h2>
+                <div class="expandable-content">
+                    <p class="mt-4 mb-4">The mobile app landscape is evolving rapidly. Artificial Intelligence (AI) and
+                        Machine Learning algorithms are providing highly personalized user experiences. Integration with
+                        the Internet of Things (IoT) allows apps to communicate with smart devices, revolutionizing
+                        operational efficiency across modern businesses.</p>
+                    <div class="expanded-text" style="display: none;">
+                        <p class="mb-4">Additionally, 5G connectivity is unlocking new possibilities for augmented
+                            reality (AR) and real-time data streaming within apps. Businesses are now prioritizing
+                            cross-platform development frameworks like Flutter and React Native to deploy faster across
+                            both iOS and Android without sacrificing native-like performance.</p>
+                    </div>
+                </div>
+                <button class="btn btn-outline read-more-btn">Read More <i
+                        class="fa-solid fa-chevron-down"></i></button>
+            </div>
+            <div class="info-img img-right fade-up text-center">
+                <img src="assets/app-trends.png" alt="Mobile App Trends"
+                    style="border-radius: var(--radius-md); max-width: 80%; display: inline-block;">
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. SEO Section -->
+    <section class="section-padding info-section">
+        <div class="container info-grid reverse">
+            <div class="info-img fade-up text-center">
+                <img src="assets/seo-vector.png" alt="SEO Necessity"
+                    style="border-radius: var(--radius-md); max-width: 80%; display: inline-block;">
+            </div>
+            <div class="fade-up">
+                <h2>Is Search Engine Optimization Necessary?</h2>
+                <div class="expandable-content">
+                    <p class="mt-4 mb-4">Absolutely. Having a beautiful website means nothing if nobody can find it.
+                        Search Engine Optimization (SEO) bridges the gap between your services and the clients actively
+                        searching for them on Google. It secures long-term visibility, outpaces competitors, and
+                        sustainably drives revenue.</p>
+                    <div class="expanded-text" style="display: none;">
+                        <p class="mb-4">Modern SEO is no longer just about keyword stuffing; it involves technical
+                            prowess, entity-based topical authority, and high-quality link building. By aligning your
+                            site's architecture with the intent of your target audience, you build a sustainable
+                            acquisition channel that continues to yield ROI long after the initial investment.</p>
+                    </div>
+                </div>
+                <button class="btn btn-outline read-more-btn">Read More <i
+                        class="fa-solid fa-chevron-down"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. Latest News / Blog Section -->
+    <section class="section-padding" id="learning">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2>Latest <span class="text-gradient">News</span></h2>
+                <p>Stay updated with our latest learning guides and strategies.</p>
+            </div>
+            <div class="blog-grid">
+                <!-- Blog 1 -->
+                <article class="glass-panel blog-card fade-up">
+                    <img src="assets/blog-money.png" alt="Earn Money Online" class="blog-img">
+                    <div class="blog-content">
+                        <h3>5 Proven Ways to Earn Money Online in 2026</h3>
+                        <p>Discover five actionable strategies to start earning money online from home in 2026.</p>
+                        <a href="blog-money.html" class="btn btn-outline"
+                            style="padding: 0.5rem 1rem; width: 100%; justify-content: center;">Read More</a>
+                    </div>
+                </article>
+                <!-- Blog 2 -->
+                <article class="glass-panel blog-card fade-up" style="transition-delay: 0.1s;">
+                    <img src="assets/blog-freelance.png" alt="Freelancing Platforms" class="blog-img">
+                    <div class="blog-content">
+                        <h3>Top Freelancing Platforms to Boost Your Income</h3>
+                        <p>Learn which freelancing websites can help you earn consistently with your skills.</p>
+                        <a href="blog-freelance.html" class="btn btn-outline"
+                            style="padding: 0.5rem 1rem; width: 100%; justify-content: center;">Read More</a>
+                    </div>
+                </article>
+                <!-- Blog 3 -->
+                <article class="glass-panel blog-card fade-up" style="transition-delay: 0.2s;">
+                    <img src="assets/blog-affiliate.png" alt="Affiliate Marketing" class="blog-img">
+                    <div class="blog-content">
+                        <h3>Affiliate Marketing Tips for Beginners</h3>
+                        <p>Step-by-step guide to start earning through affiliate marketing successfully.</p>
+                        <a href="blog-affiliate.html" class="btn btn-outline"
+                            style="padding: 0.5rem 1rem; width: 100%; justify-content: center;">Read More</a>
+                    </div>
+                </article>
+                <!-- Blog 4 -->
+                <article class="glass-panel blog-card fade-up" style="transition-delay: 0.3s;">
+                    <img src="assets/blog-monetize.png" alt="Monetize Blog" class="blog-img">
+                    <div class="blog-content">
+                        <h3>How to Monetize Your Blog or YouTube Channel</h3>
+                        <p>Practical ways to turn content creation into a reliable income source.</p>
+                        <a href="blog-monetize.html" class="btn btn-outline"
+                            style="padding: 0.5rem 1rem; width: 100%; justify-content: center;">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14. Footer Section -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1 -->
+                <div class="fade-up">
+                    <h3 class="logo mb-4" style="font-size: 1.8rem;">NEXSEO</h3>
+                    <p>The top software house in Pakistan. Ready to escalate your digital growth.</p>
+                    <div class="footer-socials">
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <!-- Col 2 -->
+                <div class="fade-up" style="transition-delay: 0.1s;">
+                    <h4 class="mb-4">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="terms.html">Terms and Conditions</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <!-- Col 3 -->
+                <div class="fade-up" style="transition-delay: 0.2s;">
+                    <h4 class="mb-4">Contact Details</h4>
+                    <ul class="footer-links">
+                        <li><i class="fa-solid fa-phone mr-2 text-gradient"></i> 03287838323</li>
+                        <li><i class="fa-solid fa-phone mr-2 text-gradient"></i> 03442296663</li>
+                        <li><i class="fa-solid fa-envelope mr-2 text-gradient"></i> hello@nexseo.agency</li>
+                        <li><i class="fa-solid fa-location-dot mr-2 text-gradient"></i> Pakistan, Punjab District
+                            Bhakkar</li>
+                    </ul>
+                </div>
+                <!-- Col 4 -->
+                <div class="fade-up" style="transition-delay: 0.3s;">
+                    <h4 class="mb-4">Newsletter</h4>
+                    <p>Subscribe to our newsletter for the latest updates and offers.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit" class="btn btn-primary" style="padding: 0.8rem;"><i
+                                class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2026 NEXSEO | All Rights Reserved
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
